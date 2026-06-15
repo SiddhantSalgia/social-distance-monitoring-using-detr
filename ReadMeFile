@@ -1,0 +1,21 @@
+Requirements:
+linux 20.04 or above
+Anaconda Navigator : Anaconda3-2020.02-Linux-x86_64.sh
+
+install all these libraries:
+PIL
+requests
+matplotlib.pyplot
+torch
+torchvision
+numpy
+cv2
+io
+os
+math
+
+Make sure the code file is in the directory: /home/user/Documents
+
+Now open the .ipynb file using jupyter notebook and run the code.
+
+Make sure that more than 1 CPU is utilized.
